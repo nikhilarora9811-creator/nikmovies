@@ -29,10 +29,10 @@ const Detail = () => {
     document.title =
       (movie?.title || movie?.name) && !isLoading
         ? movie.title || movie.name
-        : "tMovies";
+        : "NikMovies";
 
     return () => {
-      document.title = "tMovies";
+      document.title = "NikMovies";
     };
   }, [movie?.title, isLoading, movie?.name]);
 

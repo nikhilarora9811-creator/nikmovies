@@ -7,7 +7,7 @@
   <br/>
 
   <p >
-tMovies is a simple movie application built with React JS, Typescript, and Tailwind CSS, <br/> which allows users to search and view the trailer of both movies and TV series.
+NikMovies is a simple movie application built with React JS, Typescript, and Tailwind CSS, <br/> which allows users to search and view the trailer of both movies and TV series.
   </p>
 
 <p>
@@ -32,7 +32,7 @@ tMovies is a simple movie application built with React JS, Typescript, and Tailw
 </p>
    
 <h4>
-    <a href="https://tmovies-blush.vercel.app/">View Demo</a>
+    <a href="https://your-deployed-url.example.com/">View Demo</a>
   <span> · </span>
     <a href="https://github.com/sudeepmahato16/movie-app/blob/main/README.md">Documentation</a>
   <span> · </span>
